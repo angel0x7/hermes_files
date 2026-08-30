@@ -1,0 +1,4260 @@
+{
+  "total_entreprises": 450,
+  "sources": [
+    "Top50_ESN_France_Stages.xlsx",
+    "Top_200_Entreprises_Cyber_Cloud_IDF.xlsx",
+    "Liste PME IT Île-de-France (compilation manuelle, non vérifiée individuellement)"
+  ],
+  "entreprises": [
+    {
+      "categorie": "ESN",
+      "nom": "Capgemini",
+      "taille": "Grande (>300 000 salariés monde)",
+      "localisation": "Siège à Paris + plusieurs sites IDF",
+      "domaines_expertise": "Conseil, cloud, data, cybersécurité, ingénierie",
+      "lien_carrieres": "capgemini.com/fr-fr/carrieres",
+      "remarques": "Nombreux stages fin d'études, filière École."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Sopra Steria",
+      "taille": "Grande (~50 000)",
+      "localisation": "Paris, Levallois-Perret, IDF",
+      "domaines_expertise": "ERP, cybersécurité, cloud, secteur public",
+      "lien_carrieres": "soprasteria.com/fr/carrieres",
+      "remarques": "Programme stages/alternance structuré."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Atos / Eviden",
+      "taille": "Grande (~90 000)",
+      "localisation": "Bezons (siège), IDF",
+      "domaines_expertise": "Cybersécurité, HPC, cloud, big data",
+      "lien_carrieres": "atos.net/fr/carrieres",
+      "remarques": "Stages ingénieur régulièrement ouverts."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Devoteam",
+      "taille": "Grande (~10 000)",
+      "localisation": "Levallois-Perret",
+      "domaines_expertise": "Conseil IT, cloud (AWS/GCP/Azure), cybersécurité",
+      "lien_carrieres": "devoteam.com/fr/carrieres",
+      "remarques": "Bonne réputation stages/premiers emplois."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "CGI France",
+      "taille": "Grande (~10 000 en France)",
+      "localisation": "Paris, IDF",
+      "domaines_expertise": "Conseil, intégration, secteur bancaire/assurance",
+      "lien_carrieres": "cgi.com/fr/fr/carrieres",
+      "remarques": "Stages fin d'études fréquents."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Accenture (Technology)",
+      "taille": "Très grande (>700 000 monde)",
+      "localisation": "Paris La Défense",
+      "domaines_expertise": "Conseil, IA, cloud, digital",
+      "lien_carrieres": "accenture.com/fr-fr/careers",
+      "remarques": "Programme stages 'Future Talent'."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Inetum (ex-GFI)",
+      "taille": "Grande (~28 000)",
+      "localisation": "Paris, Vélizy, IDF",
+      "domaines_expertise": "Intégration, infogérance, digital",
+      "lien_carrieres": "inetum.com/fr/carrieres",
+      "remarques": "Nombreuses offres stage ingénieur."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Alten",
+      "taille": "Grande (~50 000)",
+      "localisation": "Boulogne-Billancourt (siège)",
+      "domaines_expertise": "Ingénierie IT et R&D, embarqué",
+      "lien_carrieres": "alten.fr/carrieres",
+      "remarques": "Fort volume de stages fin d'études."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Akkodis (ex-Modis/AKKA)",
+      "taille": "Grande (~30 000)",
+      "localisation": "Paris, IDF",
+      "domaines_expertise": "Ingénierie, IT, digital",
+      "lien_carrieres": "akkodis.com/fr/carrieres",
+      "remarques": "Stages ingénieur multiples secteurs."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Expleo",
+      "taille": "Grande (~19 000)",
+      "localisation": "Vélizy-Villacoublay",
+      "domaines_expertise": "Ingénierie, qualité logicielle, conseil",
+      "lien_carrieres": "expleo.com/fr/carrieres",
+      "remarques": "Stages fin d'études réguliers."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Wavestone",
+      "taille": "Moyenne (~4 000)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Conseil en transformation digitale et cyber",
+      "lien_carrieres": "wavestone.com/fr/carrieres",
+      "remarques": "Stages 'Wavestone experience'."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Talan",
+      "taille": "Moyenne-Grande (~6 000)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Conseil, data, IA, transformation digitale",
+      "lien_carrieres": "talan.com/fr/carrieres",
+      "remarques": "Stages fin d'études en data/IT."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Umanis (Sopra Steria Next)",
+      "taille": "Moyenne (~2 000)",
+      "localisation": "Levallois-Perret",
+      "domaines_expertise": "Data, BI, digital",
+      "lien_carrieres": "umanis.com/carrieres",
+      "remarques": "Filiale data de Sopra Steria."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Neurones IT",
+      "taille": "Moyenne (~5 000)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Infogérance, intégration, conseil",
+      "lien_carrieres": "neurones.net/carrieres",
+      "remarques": "Stages ponctuels, à surveiller."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Econocom",
+      "taille": "Moyenne-Grande (~10 000)",
+      "localisation": "Puteaux",
+      "domaines_expertise": "Digital workplace, financement IT",
+      "lien_carrieres": "econocom.com/fr/carrieres",
+      "remarques": "Stages digital/IT en IDF."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Sword Group",
+      "taille": "Moyenne (~3 000)",
+      "localisation": "Paris, IDF",
+      "domaines_expertise": "Solutions logicielles, conseil IT",
+      "lien_carrieres": "sword-group.com/fr/carrieres",
+      "remarques": "Offres stage ponctuelles."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Micropole",
+      "taille": "Moyenne (~1 000)",
+      "localisation": "Levallois-Perret",
+      "domaines_expertise": "Data, BI, digital analytics",
+      "lien_carrieres": "micropole.com/fr/carrieres",
+      "remarques": "Stages data/BI."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Business & Decision (Orange)",
+      "taille": "Moyenne (~2 500)",
+      "localisation": "Puteaux",
+      "domaines_expertise": "Data, IA, digital",
+      "lien_carrieres": "businessdecision.com/carrieres",
+      "remarques": "Filiale Orange Business, stages data."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Groupe Open (Inetum)",
+      "taille": "Moyenne",
+      "localisation": "Levallois-Perret",
+      "domaines_expertise": "Infrastructure, cybersécurité, cloud",
+      "lien_carrieres": "aujourdhui integré à Inetum",
+      "remarques": "Vérifier rattachement actuel à Inetum."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Smile",
+      "taille": "Moyenne (~1 800)",
+      "localisation": "Paris, IDF",
+      "domaines_expertise": "Open source, Drupal, cloud",
+      "lien_carrieres": "smile.eu/fr/carrieres",
+      "remarques": "Stages développement open source."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Onepoint",
+      "taille": "Moyenne (~3 500)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Conseil, digital, data, IA",
+      "lien_carrieres": "groupeonepoint.com/carrieres",
+      "remarques": "Stages fin d'études conseil/tech."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Magellan Partners",
+      "taille": "Moyenne (~600)",
+      "localisation": "Paris",
+      "domaines_expertise": "Conseil digital, IT, data",
+      "lien_carrieres": "magellan-partners.com/carrieres",
+      "remarques": "Stages conseil technologique."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Synetis",
+      "taille": "Petite (~200)",
+      "localisation": "Paris",
+      "domaines_expertise": "Cybersécurité pure",
+      "lien_carrieres": "synetis.com/carrieres",
+      "remarques": "Stages cybersécurité spécialisés."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Zenika",
+      "taille": "Moyenne (~500)",
+      "localisation": "Paris, IDF",
+      "domaines_expertise": "Agilité, DevOps, développement",
+      "lien_carrieres": "zenika.com/carrieres",
+      "remarques": "Stages dev/agilité."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Xebia France (ex-Xebia/Hive)",
+      "taille": "Moyenne",
+      "localisation": "Paris",
+      "domaines_expertise": "Cloud, data, agilité",
+      "lien_carrieres": "xebia.com/fr/carrieres",
+      "remarques": "Stages tech avancée."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Theodo Group",
+      "taille": "Moyenne (~600)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Développement web/mobile agile",
+      "lien_carrieres": "theodo.fr/carrieres",
+      "remarques": "Stages développement très sélectifs."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Ippon Technologies",
+      "taille": "Moyenne (~400)",
+      "localisation": "Paris",
+      "domaines_expertise": "Développement, cloud, data, IA",
+      "lien_carrieres": "ippon.fr/carrieres",
+      "remarques": "Stages fin d'études développement."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Worldline",
+      "taille": "Grande (~18 000)",
+      "localisation": "Bezons (siège)",
+      "domaines_expertise": "Paiement, fintech, cybersécurité",
+      "lien_carrieres": "worldline.com/fr/carrieres",
+      "remarques": "Stages fin d'études fintech/IT."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Square (Square Management)",
+      "taille": "Moyenne (~1 000)",
+      "localisation": "Paris",
+      "domaines_expertise": "Conseil IT, management de projet",
+      "lien_carrieres": "squaremanagement.fr/carrieres",
+      "remarques": "Stages conseil/IT."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Kaizen Solutions",
+      "taille": "Petite-Moyenne",
+      "localisation": "Paris",
+      "domaines_expertise": "Conseil IT, transformation digitale",
+      "lien_carrieres": "kaizen-solutions.net/carrieres",
+      "remarques": "Stages ponctuels."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Prodware",
+      "taille": "Moyenne (~1 700)",
+      "localisation": "Les Ulis / IDF",
+      "domaines_expertise": "ERP Microsoft Dynamics, cloud",
+      "lien_carrieres": "prodware.fr/carrieres",
+      "remarques": "Stages ERP/cloud."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Assystem",
+      "taille": "Grande (~7 000)",
+      "localisation": "Courbevoie",
+      "domaines_expertise": "Ingénierie nucléaire, énergie, IT industriel",
+      "lien_carrieres": "assystem.com/fr/carrieres",
+      "remarques": "Stages ingénierie (pas que IT pur)."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Sii France",
+      "taille": "Grande (~10 000 France)",
+      "localisation": "Massy, IDF",
+      "domaines_expertise": "Ingénierie IT, R&D, télécoms",
+      "lien_carrieres": "sii-group.com/fr/carrieres",
+      "remarques": "Fort volume stages fin d'études."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Capgemini Engineering (ex-Altran)",
+      "taille": "Grande (~50 000 France)",
+      "localisation": "Vélizy, IDF",
+      "domaines_expertise": "Ingénierie R&D, systèmes embarqués",
+      "lien_carrieres": "capgemini-engineering.com/fr/carrieres",
+      "remarques": "Stages ingénierie R&D."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Segula Technologies",
+      "taille": "Grande (~13 000)",
+      "localisation": "Paris (siège), IDF",
+      "domaines_expertise": "Ingénierie automobile, aéronautique, IT",
+      "lien_carrieres": "segula.fr/carrieres",
+      "remarques": "Stages ingénierie multi-secteurs."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Ausy (Randstad Digital)",
+      "taille": "Grande (~7 000)",
+      "localisation": "Vélizy-Villacoublay",
+      "domaines_expertise": "Ingénierie IT, aéronautique, défense",
+      "lien_carrieres": "randstaddigital.fr/carrieres",
+      "remarques": "Rattaché à Randstad Digital."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Cegedim",
+      "taille": "Moyenne-Grande (~8 000)",
+      "localisation": "Boulogne-Billancourt",
+      "domaines_expertise": "Santé, logiciels métiers, data",
+      "lien_carrieres": "cegedim.com/carrieres",
+      "remarques": "Stages IT santé/data."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Aubay",
+      "taille": "Moyenne (~4 000)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Banque/assurance, développement, TMA",
+      "lien_carrieres": "aubay.com/carrieres",
+      "remarques": "Stages fin d'études développement."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Keyrus",
+      "taille": "Moyenne (~3 000)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Data, IA, digital, management",
+      "lien_carrieres": "keyrus.com/fr/carrieres",
+      "remarques": "Stages data/IA/BI."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Viseo",
+      "taille": "Moyenne (~2 000)",
+      "localisation": "Paris, IDF",
+      "domaines_expertise": "Conseil, ERP, data, digital",
+      "lien_carrieres": "viseo.com/carrieres",
+      "remarques": "Stages conseil/IT."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Avanade",
+      "taille": "Grande (~60 000 monde)",
+      "localisation": "Paris La Défense",
+      "domaines_expertise": "Microsoft, cloud, digital (JV Accenture/Microsoft)",
+      "lien_carrieres": "avanade.com/fr-fr/careers",
+      "remarques": "Stages cloud Microsoft."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Amaris Consulting",
+      "taille": "Grande (~9 000)",
+      "localisation": "Paris (siège)",
+      "domaines_expertise": "Conseil IT, télécoms, énergie, finance",
+      "lien_carrieres": "amaris.com/fr/carrieres",
+      "remarques": "Stages conseil international."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Elca France",
+      "taille": "Petite-Moyenne",
+      "localisation": "Paris",
+      "domaines_expertise": "Ingénierie logicielle, conseil IT",
+      "lien_carrieres": "elca.fr/carrieres",
+      "remarques": "Stages développement logiciel."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Sogeti (Capgemini)",
+      "taille": "Grande (filiale Capgemini)",
+      "localisation": "Levallois-Perret, IDF",
+      "domaines_expertise": "Test, qualité logicielle, cybersécurité",
+      "lien_carrieres": "sogeti.com/fr-fr/carrieres",
+      "remarques": "Filiale Capgemini dédiée testing/QA."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Claranet France",
+      "taille": "Moyenne (~1 000)",
+      "localisation": "Paris",
+      "domaines_expertise": "Cloud, hébergement, cybersécurité",
+      "lien_carrieres": "claranet.fr/carrieres",
+      "remarques": "Stages infra/cloud."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Cellenza",
+      "taille": "Petite-Moyenne (~300)",
+      "localisation": "Paris",
+      "domaines_expertise": "Cloud Microsoft Azure, DevOps",
+      "lien_carrieres": "cellenza.com/carrieres",
+      "remarques": "Stages cloud Azure."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Amiltone",
+      "taille": "Moyenne (~700)",
+      "localisation": "Levallois-Perret",
+      "domaines_expertise": "Développement, data, cybersécurité",
+      "lien_carrieres": "amiltone.com/carrieres",
+      "remarques": "Stages fin d'études tech."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Digital Village (Hifield/CGI)",
+      "taille": "Petite-Moyenne",
+      "localisation": "Paris",
+      "domaines_expertise": "Cybersécurité",
+      "lien_carrieres": "digital-village.fr/carrieres",
+      "remarques": "Vérifier rattachement actuel (groupe Hifield)."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Adventiel",
+      "taille": "Petite (~200)",
+      "localisation": "Levallois-Perret",
+      "domaines_expertise": "Développement web/mobile, data",
+      "lien_carrieres": "adventiel.fr/carrieres",
+      "remarques": "Stages développement."
+    },
+    {
+      "categorie": "ESN",
+      "nom": "Onepoint x Rhapsodies Conseil",
+      "taille": "Petite-Moyenne (~150)",
+      "localisation": "Paris",
+      "domaines_expertise": "Conseil data, gouvernance IT",
+      "lien_carrieres": "rhapsodiesconseil.fr/carrieres",
+      "remarques": "Cabinet conseil data spécialisé."
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Thales",
+      "taille": "Grand Groupe",
+      "localisation": "Vélizy / Élancourt / Massy",
+      "secteur_activite": "Défense & Aerospace",
+      "missions_cyber_cloud": "Cybersécurité, Sécurité OT, SOC, Cryptographie",
+      "lien_carrieres": "https://www.thalesgroup.com/fr/carriere"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Airbus / Airbus Protect",
+      "taille": "Grand Groupe",
+      "localisation": "Élancourt / Toulouse",
+      "secteur_activite": "Aéronautique & Défense",
+      "missions_cyber_cloud": "Cyberdéfense, Sécurité Embarquée, Sécurité OT, SOC",
+      "lien_carrieres": "https://www.airbus.com/en/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Safran",
+      "taille": "Grand Groupe",
+      "localisation": "Vélizy / Issy / Massy",
+      "secteur_activite": "Aéronautique & Défense",
+      "missions_cyber_cloud": "Sécurité des Systèmes Embarqués, Cloud Security, Red/Blue Team",
+      "lien_carrieres": "https://www.safran-group.com/fr/talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Renault Group / Ampère",
+      "taille": "Grand Groupe",
+      "localisation": "Guyancourt (Technocentre)",
+      "secteur_activite": "Automobile & Mobilité",
+      "missions_cyber_cloud": "Cybersécurité Véhicule Connecté, OT Usines, AWS",
+      "lien_carrieres": "https://jobs.renaultgroup.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Dassault Aviation",
+      "taille": "Grand Groupe",
+      "localisation": "Saint-Cloud / Suresnes",
+      "secteur_activite": "Aéronautique",
+      "missions_cyber_cloud": "Cybersécurité Systèmes de Mission, Sécurité Réseau, SSI",
+      "lien_carrieres": "https://www.dassault-aviation.com/fr/defense/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Dassault Systèmes",
+      "taille": "Grand Groupe",
+      "localisation": "Vélizy-Villacoublay",
+      "secteur_activite": "Éditeur Logiciels / Cloud",
+      "missions_cyber_cloud": "3DEXPERIENCE Cloud Security, DevSecOps, IAM",
+      "lien_carrieres": "https://careers.3ds.com/fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "MBDA",
+      "taille": "Grand Groupe",
+      "localisation": "Le Plessis-Robinson",
+      "secteur_activite": "Défense & Missiles",
+      "missions_cyber_cloud": "Cybersécurité Systèmes d'Armement, Threat Intelligence",
+      "lien_carrieres": "https://jobs.mbda-systems.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Naval Group",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Ollioules",
+      "secteur_activite": "Défense Navale",
+      "missions_cyber_cloud": "Cybersécurité Navires & Systèmes Combattants, SOC, OT",
+      "lien_carrieres": "https://www.naval-group.com/fr/talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Alstom",
+      "taille": "Grand Groupe",
+      "localisation": "Saint-Ouen",
+      "secteur_activite": "Transport Ferroviaire",
+      "missions_cyber_cloud": "Cybersécurité Signalisation Ferroviaire (OT), Sécurité IoT",
+      "lien_carrieres": "https://jobsearch.alstom.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Stellantis",
+      "taille": "Grand Groupe",
+      "localisation": "Poissy / Vélizy",
+      "secteur_activite": "Automobile",
+      "missions_cyber_cloud": "Automotive Cybersecurity, Security Operations, Cloud Security",
+      "lien_carrieres": "https://careers.stellantis.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Safran Electronics & Defense",
+      "taille": "Grand Groupe",
+      "localisation": "Éragny / Massy",
+      "secteur_activite": "Défense & Électronique",
+      "missions_cyber_cloud": "Sécurité logicielle critique, Cryptographie, Audit",
+      "lien_carrieres": "https://www.safran-group.com/fr/societes/safran-electronics-defense"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Schneider Electric",
+      "taille": "Grand Groupe",
+      "localisation": "Rueil-Malmaison",
+      "secteur_activite": "Énergie & OT",
+      "missions_cyber_cloud": "Cybersecurity OT/ICS, Cloud Security, IoT Security",
+      "lien_carrieres": "https://www.se.com/fr/fr/about-us/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "RATP Group",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Transport public",
+      "missions_cyber_cloud": "Sécurité SI Industriels (OT), SOC, Cyber-résilience",
+      "lien_carrieres": "https://www.ratp.fr/groupe-ratp/rejoignez-nous"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "SNCF / SNCF Réseau",
+      "taille": "Grand Groupe",
+      "localisation": "Saint-Denis",
+      "secteur_activite": "Transport & Logistique",
+      "missions_cyber_cloud": "Cybersécurité Réseau, CERT SNCF, Sécurité équipement voie",
+      "lien_carrieres": "https://www.emploi.sncf.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Air France - KLM",
+      "taille": "Grand Groupe",
+      "localisation": "Roissy / Paray-Vieille-Poste",
+      "secteur_activite": "Transport Aérien",
+      "missions_cyber_cloud": "Cloud Security AWS/Azure, Threat Monitoring, SOC",
+      "lien_carrieres": "https://recrutement.airfrance.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Orange Cyberdefense / Orange",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense / Châtillon",
+      "secteur_activite": "Télécoms & Cyber",
+      "missions_cyber_cloud": "SOC, CERT, Cloud Security, Pentest, IAM",
+      "lien_carrieres": "https://orangecyberdefense.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "EDF",
+      "taille": "Grand Groupe",
+      "localisation": "Palaiseau / Paris",
+      "secteur_activite": "Énergie & Nucléaire",
+      "missions_cyber_cloud": "Cybersécurité Industrielle (OT), CERT-EDF, Protection OIV",
+      "lien_carrieres": "https://www.edf.fr/edf-recrute"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "TotalEnergies",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Énergie",
+      "missions_cyber_cloud": "Cloud Security Governance, SOC & Incident Response, OT Security",
+      "lien_carrieres": "https://totalenergies.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "ENGIE",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Énergie",
+      "missions_cyber_cloud": "SecOps, Architecture Sécurité Cloud, Threat Intelligence",
+      "lien_carrieres": "https://jobs.engie.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Bouygues Telecom",
+      "taille": "Grand Groupe",
+      "localisation": "Meudon",
+      "secteur_activite": "Télécommunications",
+      "missions_cyber_cloud": "Sécurité Réseaux 5G/Core, SOC, DevSecOps",
+      "lien_carrieres": "https://www.bouyguestelecom-recrute.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "SFR / Altice",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Télécommunications",
+      "missions_cyber_cloud": "Sécurité Telecom, Fraud & Cyber Risk, SOC/SIEM",
+      "lien_carrieres": "https://www.alticefrance.com/talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "RTE",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Énergie & Réseau",
+      "missions_cyber_cloud": "Sécurité Réseau Transport Électrique (OT), CERT RTE, IAM",
+      "lien_carrieres": "https://www.rte-france.com/rejoignez-nous"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Air Liquide",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Gaz & Industrie",
+      "missions_cyber_cloud": "Industrial Cybersecurity, Digital Security Office, AWS Security",
+      "lien_carrieres": "https://www.airliquide.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Saint-Gobain",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Matériaux & Industrie",
+      "missions_cyber_cloud": "Global Cyber Security Operations, Cloud Governance",
+      "lien_carrieres": "https://www.saint-gobain.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Veolia",
+      "taille": "Grand Groupe",
+      "localisation": "Aubervilliers",
+      "secteur_activite": "Services Environnement",
+      "missions_cyber_cloud": "SOC Global, Sécurité IoT & OT, Cloud AWS Security",
+      "lien_carrieres": "https://www.veolia.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "BNP Paribas",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Pantin",
+      "secteur_activite": "Banque & Finance",
+      "missions_cyber_cloud": "CERT-BNP, Cyber Analytics, SOC, Security Architecture, AWS",
+      "lien_carrieres": "https://group.bnpparibas/emploi-carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Société Générale",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Banque & Finance",
+      "missions_cyber_cloud": "CERT/SOC, Pentest, IAM, DevSecOps, Cloud Security AWS",
+      "lien_carrieres": "https://careers.societegenerale.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Crédit Agricole CIB / GIP",
+      "taille": "Grand Groupe",
+      "localisation": "Montrouge",
+      "secteur_activite": "Banque & Finance",
+      "missions_cyber_cloud": "Cyber Threat Intelligence, Incident Response, SIEM/SOAR",
+      "lien_carrieres": "https://www.credit-agricole.com/recrutement"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "AXA Group / AXA GO",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Assurance & Services",
+      "missions_cyber_cloud": "AXA Cyber Protection Center, Cloud Security, Red Team",
+      "lien_carrieres": "https://www.axa.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "BPCE",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Banque & Assurance",
+      "missions_cyber_cloud": "SOC Groupe, Sécurité applicative, Cloud Security",
+      "lien_carrieres": "https://recrutement.bpce.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Caisse des Dépôts",
+      "taille": "Institution Publique",
+      "localisation": "Paris",
+      "secteur_activite": "Banque & Finance",
+      "missions_cyber_cloud": "Sécurité des Systèmes d'Information (SSI), SOC, Gouvernance",
+      "lien_carrieres": "https://www.caissedesdepots.fr/recrutement"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Natixis",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Banque d'Investissement",
+      "missions_cyber_cloud": "Cyber Defense Center, Security Engineering, DevSecOps",
+      "lien_carrieres": "https://www.natixis.com/natixis/jcms/ala_5026/fr/recrutement"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Allianz France",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Assurance",
+      "missions_cyber_cloud": "Cyber Security Governance, Penetration Testing, Cloud",
+      "lien_carrieres": "https://www.allianz.fr/qui-sommes-nous/carrieres.html"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Euronext",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Bourse & Marchés",
+      "missions_cyber_cloud": "Exchange Security Operations, Infrastructure Cyber, Threat Intel",
+      "lien_carrieres": "https://www.euronext.com/en/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Amundi",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Gestion d'Actifs",
+      "missions_cyber_cloud": "IT Risk & Cyber Security, Identity & Access Management",
+      "lien_carrieres": "https://www.amundi.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "OVHcloud",
+      "taille": "ETI / Tech",
+      "localisation": "Roubaix / Paris",
+      "secteur_activite": "Cloud Provider",
+      "missions_cyber_cloud": "Cloud Security Infrastructure, Anti-DDoS, OpenSource",
+      "lien_carrieres": "https://careers.ovhcloud.com/fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Stormshield",
+      "taille": "ETI / Pure Player",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Développement Firewall/UTM, Sécurité Réseau, OT Security",
+      "lien_carrieres": "https://www.stormshield.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Vade (Hornetsecurity)",
+      "taille": "Mid-cap / Tech",
+      "localisation": "Paris / Palaiseau",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Email Cybersecurity, AI Threat Detection, SOC/CERT",
+      "lien_carrieres": "https://www.vadesecure.com/fr/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Wallix",
+      "taille": "Mid-cap / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "PAM (Privileged Access Management), Cloud & Identity Security",
+      "lien_carrieres": "https://www.wallix.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sekoia.io",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris / Rueil",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Sekoia SOC / XDR, Cyber Threat Intelligence, Detection",
+      "lien_carrieres": "https://www.sekoia.io/fr/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Datadog",
+      "taille": "Tech / Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "Éditeur Cloud",
+      "missions_cyber_cloud": "Cloud Security Posture Management (CSPM), SIEM Log Analysis",
+      "lien_carrieres": "https://www.datadoghq.com/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "LVMH",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Luxe & Retail",
+      "missions_cyber_cloud": "Global Cyber Defense, Cloud AWS/Azure Security, E-Commerce",
+      "lien_carrieres": "https://www.lvmh.fr/talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Kering",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Luxe & Mode",
+      "missions_cyber_cloud": "Cybersecurity Operations, Identity & Access Management",
+      "lien_carrieres": "https://www.kering.com/fr/talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "L'Oréal",
+      "taille": "Grand Groupe",
+      "localisation": "Clichy",
+      "secteur_activite": "Cosmétique & Retail",
+      "missions_cyber_cloud": "Cyber Operations, Cloud AWS, IoT/Factory Security",
+      "lien_carrieres": "https://careers.loreal.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sanofi",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Gentilly",
+      "secteur_activite": "Pharmacie & Santé",
+      "missions_cyber_cloud": "Cybersecurity Manufacturing (OT), Cloud Security, IAM",
+      "lien_carrieres": "https://www.sanofi.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Pernod Ricard",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Agroalimentaire",
+      "missions_cyber_cloud": "Cyber Risk & Compliance, Cloud AWS Security, SOC",
+      "lien_carrieres": "https://www.pernod-ricard.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Danone",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Agroalimentaire",
+      "missions_cyber_cloud": "Global Cybersecurity Operations, Industrial IT/OT Security",
+      "lien_carrieres": "https://careers.danone.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "La Poste Group",
+      "taille": "Grand Groupe",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Services & Banque",
+      "missions_cyber_cloud": "CERT La Poste, SOC, Cloud Security AWS/Azure",
+      "lien_carrieres": "https://www.laposterecrute.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Groupe ADP",
+      "taille": "Grand Groupe",
+      "localisation": "Tremblay-en-France",
+      "secteur_activite": "Gestion Aéroportuaire",
+      "missions_cyber_cloud": "Cybersécurité Infrastructures Critiques (OT/IT), SOC",
+      "lien_carrieres": "https://www.parisaeroport.fr/groupe/rh"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Criteo",
+      "taille": "Tech / Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "AdTech & Big Data",
+      "missions_cyber_cloud": "Cloud Security Engineering (AWS/GCP), SecOps",
+      "lien_carrieres": "https://careers.criteo.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "ArianeGroup",
+      "taille": "Grand Groupe",
+      "localisation": "Les Mureaux",
+      "secteur_activite": "Aéronautique & Défense",
+      "missions_cyber_cloud": "Cybersécurité Systèmes Spatiaux, Sécurité Réseau, OT",
+      "lien_carrieres": "https://www.ariane.group/fr/talents/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Eiffage",
+      "taille": "Grand Groupe",
+      "localisation": "Vélizy-Villacoublay",
+      "secteur_activite": "BTP & Infrastructures",
+      "missions_cyber_cloud": "Sécurité des SI, Cloud Security, Protection des données chantiers",
+      "lien_carrieres": "https://www.eiffage.com/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Vinci / Vinci Energies",
+      "taille": "Grand Groupe",
+      "localisation": "Nanterre",
+      "secteur_activite": "BTP & Services",
+      "missions_cyber_cloud": "Cybersecurity Governance, OT Security dans les smart buildings",
+      "lien_carrieres": "https://www.vinci.com/vinci.nsf/fr/carrieres.htm"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Bouygues Construction",
+      "taille": "Grand Groupe",
+      "localisation": "Guyancourt (Challenger)",
+      "secteur_activite": "BTP & Smart Cities",
+      "missions_cyber_cloud": "Sécurité des SI, IoT Security, Cloud Infrastructure",
+      "lien_carrieres": "https://www.bouygues-construction.com/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Orano",
+      "taille": "Grand Groupe",
+      "localisation": "Châtillon",
+      "secteur_activite": "Nucléaire & Énergie",
+      "missions_cyber_cloud": "Sécurité OT/ICS, Protection des Installations Nucléaires, SOC",
+      "lien_carrieres": "https://www.orano.group/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Legrand",
+      "taille": "Grand Groupe",
+      "localisation": "Bagnolet / Limoges",
+      "secteur_activite": "Infrastructures Électriques",
+      "missions_cyber_cloud": "IoT Cybersecurity, Cloud Security AWS, Embedded Security",
+      "lien_carrieres": "https://www.legrandgroup.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Nokia France",
+      "taille": "Grand Groupe",
+      "localisation": "Nozay (Saclay)",
+      "secteur_activite": "Télécommunications",
+      "missions_cyber_cloud": "5G Network Security, Telco Cloud, Security Research Labs",
+      "lien_carrieres": "https://www.nokia.com/about-us/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sagemcom",
+      "taille": "ETI / Tech",
+      "localisation": "Rueil-Malmaison",
+      "secteur_activite": "Électronique & Telecom",
+      "missions_cyber_cloud": "Sécurité des Équipements Embarqués, Cryptographie",
+      "lien_carrieres": "https://www.sagemcom.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Valeo",
+      "taille": "Grand Groupe",
+      "localisation": "Créteil / Paris",
+      "secteur_activite": "Équipementier Automobile",
+      "missions_cyber_cloud": "Automotive Cybersecurity, Secure Software Architecture, Cloud",
+      "lien_carrieres": "https://www.valeo.com/fr/talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Forvia (Faurecia)",
+      "taille": "Grand Groupe",
+      "localisation": "Nanterre",
+      "secteur_activite": "Équipementier Automobile",
+      "missions_cyber_cloud": "Cybersecurity Operations, Connected Car Security, OT Usines",
+      "lien_carrieres": "https://www.forvia.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Exotec",
+      "taille": "Scale-up / DeepTech",
+      "localisation": "Paris / Croix",
+      "secteur_activite": "Robotique Industrielle",
+      "missions_cyber_cloud": "Sécurité des Robots Industriels, OT/IoT Security, Cloud AWS",
+      "lien_carrieres": "https://www.exotec.com/fr/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Arkema",
+      "taille": "Grand Groupe",
+      "localisation": "Colombes",
+      "secteur_activite": "Chimie Spécialisée",
+      "missions_cyber_cloud": "Cybersecurity OT/ICS, Governance & Risk, SOC Monitoring",
+      "lien_carrieres": "https://www.arkema.com/global/fr/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Servier",
+      "taille": "Grand Groupe",
+      "localisation": "Suresnes / Saclay",
+      "secteur_activite": "Pharmacie",
+      "missions_cyber_cloud": "Sécurité des données de santé, Cloud Security AWS, SOC",
+      "lien_carrieres": "https://servier.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ipsen",
+      "taille": "Grand Groupe",
+      "localisation": "Boulogne-Billancourt",
+      "secteur_activite": "Biopharma",
+      "missions_cyber_cloud": "Cyber Risk Management, IAM, Security Operations Center",
+      "lien_carrieres": "https://www.ipsen.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "KNDS France (Nexter)",
+      "taille": "Grand Groupe",
+      "localisation": "Versailles",
+      "secteur_activite": "Défense Terrestre",
+      "missions_cyber_cloud": "Cybersécurité des Véhicules de Combat, Embedded Security, OT",
+      "lien_carrieres": "https://www.knds.fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "La Banque Postale",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Banque & Assurance",
+      "missions_cyber_cloud": "Sécurité des Services Bancaires en Ligne, Fraud Detection, CERT",
+      "lien_carrieres": "https://www.labanquepostale.com/institutionnel/carrieres.html"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "BoursoBank",
+      "taille": "Filiale / Tech",
+      "localisation": "Boulogne-Billancourt",
+      "secteur_activite": "Banque en Ligne",
+      "missions_cyber_cloud": "Cloud Security AWS, AppSec, Fraud & Cyber Intelligence",
+      "lien_carrieres": "https://boursobank-recrute.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Crédit Mutuel Arkéa",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Brest",
+      "secteur_activite": "Banque & Fintech",
+      "missions_cyber_cloud": "SOC/CERT, Sécurité des API bancaires, Cloud Infrastructure",
+      "lien_carrieres": "https://www.arkea.com/recrutement"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Rothschild & Co",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Banque d'Affaires",
+      "missions_cyber_cloud": "Cyber Risk Governance, Security Operations, IAM, Cloud Security",
+      "lien_carrieres": "https://www.rothschildandco.com/en/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Lazard",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Banque d'Investissement",
+      "missions_cyber_cloud": "Information Security Engineering, Cloud Protection, Threat Mgmt",
+      "lien_carrieres": "https://www.lazard.com/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "CNP Assurances",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Assurance",
+      "missions_cyber_cloud": "SSI, Sécurité des SI de Santé et Prévoyance, Governance & SOC",
+      "lien_carrieres": "https://www.cnp.fr/groupe-cnp-assurances/nos-talents"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Generali France",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Assurance",
+      "missions_cyber_cloud": "Cyber Security Office, SOC Monitoring, Incident Response",
+      "lien_carrieres": "https://www.generali.fr/nos-engagements/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "SCOR",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Réassurance",
+      "missions_cyber_cloud": "Global Cyber Risk, Infrastructure Security, Cloud AWS/Azure",
+      "lien_carrieres": "https://www.scor.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Covéa (MAAF, MMA, GMF)",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Assurance",
+      "missions_cyber_cloud": "Sécurité des Systèmes d'Information, Red Team, SOC",
+      "lien_carrieres": "https://www.covea.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Malakoff Humanis",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Protection Sociale",
+      "missions_cyber_cloud": "Cyber Threat Intelligence, IAM, Cloud Security",
+      "lien_carrieres": "https://www.malakoffhumanis.com/groupe/recrutement/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "AG2R La Mondiale",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Assurance & Prévoyance",
+      "missions_cyber_cloud": "SSI, SecOps, Governance & Compliance, Cloud Protection",
+      "lien_carrieres": "https://www.ag2rlamondiale.fr/groupe/rejoignez-nous"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Qonto",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Fintech / Neobanque",
+      "missions_cyber_cloud": "AppSec, AWS Cloud Security Posture, DevSecOps, Incident Response",
+      "lien_carrieres": "https://qonto.com/fr/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "TEHTRIS",
+      "taille": "Mid-cap / Tech",
+      "localisation": "Paris / Bordeaux",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "XDR Platform, Detection Engineering, EDR/SIEM Development",
+      "lien_carrieres": "https://tehtris.com/fr/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Gatewatcher",
+      "taille": "Mid-cap / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Sondes NDR/NTA, Cyber Threat Intelligence, Deep Packet Inspection",
+      "lien_carrieres": "https://www.gatewatcher.com/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Mindflow",
+      "taille": "Start-up / Tech",
+      "localisation": "Paris / Boulogne",
+      "secteur_activite": "Pure Player Cyber / SOAR",
+      "missions_cyber_cloud": "Automation SOAR, SecOps Integration, Cloud Native Security",
+      "lien_carrieres": "https://www.mindflow.io/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ubika",
+      "taille": "Mid-cap / Tech",
+      "localisation": "Paris / Boulogne",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Web Application Firewall (WAF), Cloud AppSec, SecOps",
+      "lien_carrieres": "https://www.ubikasec.com/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "CrowdStrike France",
+      "taille": "Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Endpoint Protection, Cloud Security, Threat Hunting, Incident Response",
+      "lien_carrieres": "https://www.crowdstrike.com/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Palo Alto Networks France",
+      "taille": "Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Network & Cloud Security (Prisma), SOC Automation (Cortex)",
+      "lien_carrieres": "https://www.paloaltonetworks.com/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Fortinet France",
+      "taille": "Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Security Fabric, FortiGate NGFW, OT Security Solutions",
+      "lien_carrieres": "https://www.fortinet.com/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Trend Micro France",
+      "taille": "Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Cloud One Security, Attack Surface Risk Management, Threat Research",
+      "lien_carrieres": "https://www.trendmicro.com/en_us/about/careers.html"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Zscaler France",
+      "taille": "Multinationale",
+      "localisation": "Paris",
+      "secteur_activite": "Pure Player Cyber",
+      "missions_cyber_cloud": "Zero Trust Exchange, Cloud Network Security, SASE",
+      "lien_carrieres": "https://www.zscaler.com/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Scaleway",
+      "taille": "ETI / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Cloud Provider",
+      "missions_cyber_cloud": "Cloud Infrastructure Security, IAM, Network & Platform Cyber",
+      "lien_carrieres": "https://www.scaleway.com/fr/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Outscale (Dassault Systèmes)",
+      "taille": "Filiale Cloud Souverain",
+      "localisation": "Saint-Cloud",
+      "secteur_activite": "Cloud Provider",
+      "missions_cyber_cloud": "SecNumCloud Infrastructure, DevSecOps, Identity & Cryptography",
+      "lien_carrieres": "https://fr.outscale.com/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Mirakl",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Éditeur SaaS E-Commerce",
+      "missions_cyber_cloud": "Cloud AWS AppSec, DevSecOps, Penetration Testing, IAM",
+      "lien_carrieres": "https://www.mirakl.com/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Shift Technology",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Insurtech / IA Cyber",
+      "missions_cyber_cloud": "AI Fraud Detection, Cyber Risk Analytics, SecOps",
+      "lien_carrieres": "https://www.shift-technology.com/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Contentsquare",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Analytics SaaS",
+      "missions_cyber_cloud": "Global Data Privacy & Cyber, Cloud AWS/GCP Security",
+      "lien_carrieres": "https://contentsquare.com/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ledger",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Crypto & Hardware Cyber",
+      "missions_cyber_cloud": "Hardware Wallet Security, Donjon Attack Lab, Smart Contract",
+      "lien_carrieres": "https://www.ledger.com/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Doctolib",
+      "taille": "Scale-up / Tech",
+      "localisation": "Levallois-Perret",
+      "secteur_activite": "HealthTech",
+      "missions_cyber_cloud": "Sécurité Données de Santé (HDS), AWS Infrastructure, AppSec",
+      "lien_carrieres": "https://about.doctolib.fr/carrieres/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Canal+ Group",
+      "taille": "Grand Groupe",
+      "localisation": "Boulogne-Billancourt",
+      "secteur_activite": "Médias & Streaming",
+      "missions_cyber_cloud": "Anti-Piracy Cyber Engineering, Cloud Security, Content Protection",
+      "lien_carrieres": "https://www.canalplusgroup.com/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ubisoft",
+      "taille": "Grand Groupe / Tech",
+      "localisation": "Saint-Mandé",
+      "secteur_activite": "Jeux Vidéo & Tech",
+      "missions_cyber_cloud": "Online Anti-Cheat Engineering, Cloud AWS Security, Live SOC",
+      "lien_carrieres": "https://www.ubisoft.com/en-us/company/careers"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Iliad (Free)",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Télécommunications",
+      "missions_cyber_cloud": "Sécurité Réseau 5G/Fibre, CERT-Free, Infrastructure Cloud",
+      "lien_carrieres": "https://www.iliad.fr/fr/carrieres"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Hermès",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Pantin",
+      "secteur_activite": "Luxe",
+      "missions_cyber_cloud": "Global Information Security, E-Commerce Protection, IAM",
+      "lien_carrieres": "https://talents.hermes.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Chanel",
+      "taille": "Grand Groupe",
+      "localisation": "Paris",
+      "secteur_activite": "Luxe",
+      "missions_cyber_cloud": "Cybersecurity Operations, Identity & Access Management, AWS Cloud",
+      "lien_carrieres": "https://www.chanel.com/fr/careers/"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Carrefour",
+      "taille": "Grand Groupe",
+      "localisation": "Massy",
+      "secteur_activite": "Grande Distribution",
+      "missions_cyber_cloud": "SecOps, E-Commerce Cloud Security, Retail IoT/POS Security",
+      "lien_carrieres": "https://recrute.carrefour.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Decathlon",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Croix",
+      "secteur_activite": "Sport & Retail",
+      "missions_cyber_cloud": "Cybersecurity in IoT Devices, AWS Cloud Security Posture, DevSecOps",
+      "lien_carrieres": "https://recrutement.decathlon.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "C2S (Compagnie de Services Informatiques)",
+      "taille": "PME",
+      "localisation": "Guyancourt (78280)",
+      "secteur_activite": "Services IT & Sécurité",
+      "missions_cyber_cloud": "Maintenance d'infrastructures, sécurisation de réseaux TPE/PME",
+      "lien_carrieres": "https://www.c2s-fr.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "BA Info",
+      "taille": "PME",
+      "localisation": "Trappes (78190)",
+      "secteur_activite": "Infogérance & Cloud PME",
+      "missions_cyber_cloud": "Sécurisation réseau, migration Cloud, téléphonie IP & sauvegardes",
+      "lien_carrieres": "https://www.bainfo.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "RCB Informatique",
+      "taille": "PME",
+      "localisation": "Guyancourt (78280)",
+      "secteur_activite": "Services IT & Sécurité SI",
+      "missions_cyber_cloud": "Maintenance et supervision de parcs informatiques, protection de données",
+      "lien_carrieres": "https://www.rcb-informatique.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "ID Numérique",
+      "taille": "PME",
+      "localisation": "Voisins-le-Bretonneux (78960)",
+      "secteur_activite": "Solutions Numériques",
+      "missions_cyber_cloud": "Intégration d'outils logiciels, infrastructure de données locales",
+      "lien_carrieres": "https://www.idnumerique.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "NetStaff / NetStaff Security",
+      "taille": "PME",
+      "localisation": "Montigny-le-Bretonneux (78180)",
+      "secteur_activite": "Cybersécurité & Réseaux",
+      "missions_cyber_cloud": "Audit de sécurité, intégration de pare-feu et supervision de flux",
+      "lien_carrieres": "https://www.netstaff.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Apside SQY (Agence Locale)",
+      "taille": "Agence PME/ETI",
+      "localisation": "Montigny-le-Bretonneux (78180)",
+      "secteur_activite": "Ingénierie & Conseil IT",
+      "missions_cyber_cloud": "Soutien aux projets locaux en cybersécurité, réseaux et embarqué",
+      "lien_carrieres": "https://www.apside.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Nware",
+      "taille": "PME",
+      "localisation": "Montigny-le-Bretonneux (78180)",
+      "secteur_activite": "Cloud & Infrastructures",
+      "missions_cyber_cloud": "Hébergement sécurisé, architectures Cloud privées et infogérance",
+      "lien_carrieres": "https://www.nware.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Systemis",
+      "taille": "PME / Pure Player",
+      "localisation": "Montigny-le-Bretonneux (78180)",
+      "secteur_activite": "Cybersécurité PME",
+      "missions_cyber_cloud": "Audit, Pentest, SOC managé, sécurité des infrastructures critiques",
+      "lien_carrieres": "https://www.systemis.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "A2I Informatique",
+      "taille": "PME",
+      "localisation": "Guyancourt (78280)",
+      "secteur_activite": "Ingénierie & Systèmes",
+      "missions_cyber_cloud": "Développement sur mesure, intégration de systèmes et sécurité de flux",
+      "lien_carrieres": "https://www.a2i-informatique.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Axians Cybersecurity (Site Yvelines)",
+      "taille": "PME / Intégrateur",
+      "localisation": "Montigny-le-Bretonneux (78180)",
+      "secteur_activite": "Cybersécurité & Réseaux",
+      "missions_cyber_cloud": "Sécurité des réseaux industriels, SOC, protection des accès et IAM",
+      "lien_carrieres": "https://www.axians.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "JCDecaux Tech / IoT Lab",
+      "taille": "Division R&D PME/ETI",
+      "localisation": "Plaisir (78370)",
+      "secteur_activite": "Mobilier Urbain & IoT",
+      "missions_cyber_cloud": "Sécurisation des objets connectés urbains, Cloud AWS, télégestion OT",
+      "lien_carrieres": "https://www.jcdecaux.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Eole Consulting SQY",
+      "taille": "PME",
+      "localisation": "Élancourt (78990)",
+      "secteur_activite": "Ingénierie Systèmes & Telecom",
+      "missions_cyber_cloud": "Architecture réseau, sécurité des données embarquées et mobiles",
+      "lien_carrieres": "https://www.eole-consulting.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Audec Systèmes",
+      "taille": "TPE/PME",
+      "localisation": "Villepreux (78450)",
+      "secteur_activite": "Informatique & Réseaux",
+      "missions_cyber_cloud": "Audit de parc, sécurisation des serveurs et sauvegarde Cloud",
+      "lien_carrieres": "https://www.audec-systemes.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Intrapole",
+      "taille": "PME",
+      "localisation": "Plaisir (78370)",
+      "secteur_activite": "Infogérance & Cybersécurité",
+      "missions_cyber_cloud": "Supervision 24/7, pare-feu, PRA/PCA, serveurs Cloud sécurisés",
+      "lien_carrieres": "https://www.intrapole-tech.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Redopus",
+      "taille": "PME",
+      "localisation": "Élancourt (78990)",
+      "secteur_activite": "Cybersécurité & Audit",
+      "missions_cyber_cloud": "Évaluation d'architectures, sécurisation de réseaux PME",
+      "lien_carrieres": "https://www.redopus.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Prium Solutions",
+      "taille": "PME",
+      "localisation": "Élancourt (78990)",
+      "secteur_activite": "Solutions Digitales & IT",
+      "missions_cyber_cloud": "Développement applicatif sécurisé, intégration réseau et Cloud",
+      "lien_carrieres": "https://www.prium-solutions.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sintegra",
+      "taille": "PME",
+      "localisation": "Plaisir (78370)",
+      "secteur_activite": "Infrastructures & OT",
+      "missions_cyber_cloud": "Sécurisation de contrôleurs industriels, réseaux d'usines (OT)",
+      "lien_carrieres": "https://www.sintegra.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Pérenne'IT",
+      "taille": "PME",
+      "localisation": "Versailles (78000)",
+      "secteur_activite": "DSI Externalisée & Cyber",
+      "missions_cyber_cloud": "Audit SSI, gouvernance NIS2, transition Cloud et sécurisation réseaux",
+      "lien_carrieres": "https://www.perenne-it.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "High Tech Communications (HTCS)",
+      "taille": "PME",
+      "localisation": "Versailles (78000)",
+      "secteur_activite": "Telecom & Réseaux Sécurisés",
+      "missions_cyber_cloud": "Téléphonie IP pro, VPN d'entreprise, protection des accès internet",
+      "lien_carrieres": "https://www.htcs.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Overlan",
+      "taille": "PME",
+      "localisation": "Jouy-en-Josas (78350)",
+      "secteur_activite": "Ingénierie & Cybersécurité",
+      "missions_cyber_cloud": "Développement logiciel sécurisé, protection d'infrastructures",
+      "lien_carrieres": "https://www.overlan.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Cybervaillance",
+      "taille": "PME",
+      "localisation": "Versailles (78000)",
+      "secteur_activite": "Conseil Cybersécurité",
+      "missions_cyber_cloud": "Audit 360°, RSSI externalisé, gestion de SOC et souveraineté",
+      "lien_carrieres": "https://www.cybervaillance.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ostrum Tech",
+      "taille": "PME",
+      "localisation": "Vélizy-Villacoublay (78140)",
+      "secteur_activite": "Systèmes Critiques & IT",
+      "missions_cyber_cloud": "Sécurité des systèmes embarqués et infrastructures industrielles",
+      "lien_carrieres": "https://www.ostrum-tech.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Epsight",
+      "taille": "PME",
+      "localisation": "Versailles (78000)",
+      "secteur_activite": "Expertise SI & Cloud",
+      "missions_cyber_cloud": "Co-infogérance, architectures hybrides Cloud, MFA/IAM et PRA",
+      "lien_carrieres": "https://www.epsight.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Soreprise",
+      "taille": "PME",
+      "localisation": "Vélizy-Villacoublay (78140)",
+      "secteur_activite": "Intégration Réseau & Cyber",
+      "missions_cyber_cloud": "Supervision SI, pare-feu nouvelle génération, sécurité WiFi pro",
+      "lien_carrieres": "https://www.soreprise.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Neosecure",
+      "taille": "PME",
+      "localisation": "Satory / Versailles (78000)",
+      "secteur_activite": "Sécurité Defense & OT",
+      "missions_cyber_cloud": "Expertise en protection des systèmes électroniques et réseaux critiques",
+      "lien_carrieres": "https://www.neosecure.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ineo Digital (Equans)",
+      "taille": "Division PME/ETI",
+      "localisation": "Vélizy-Villacoublay (78140)",
+      "secteur_activite": "Réseaux & Cybersécurité",
+      "missions_cyber_cloud": "Infrastructures télécoms sécurisées, smart building et sécurité IoT",
+      "lien_carrieres": "https://www.equans.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "C-Risk",
+      "taille": "PME",
+      "localisation": "Vélizy-Villacoublay (78140)",
+      "secteur_activite": "Gestion des Risques Cyber",
+      "missions_cyber_cloud": "Quantification des risques cyber (méthode FAIR), conformité",
+      "lien_carrieres": "https://www.c-risk.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Certilience (Agence IDF)",
+      "taille": "PME / Pure Player",
+      "localisation": "Massy (91120)",
+      "secteur_activite": "Cybersécurité",
+      "missions_cyber_cloud": "Pentest, audit d'architecture, réponse aux incidents et SOC",
+      "lien_carrieres": "https://www.certilience.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Symphony Telecom",
+      "taille": "PME",
+      "localisation": "Massy (91120)",
+      "secteur_activite": "Réseaux & Télécoms",
+      "missions_cyber_cloud": "Interconnexion sécurisée de sites (MPLS/SD-WAN), pare-feu Cloud",
+      "lien_carrieres": "https://www.symphonytelecom.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Adisos",
+      "taille": "PME",
+      "localisation": "Les Ulis (91940)",
+      "secteur_activite": "Infogérance & Sauvegarde Cloud",
+      "missions_cyber_cloud": "Protection des données sensibles, sauvegardes externalisées et PRA",
+      "lien_carrieres": "https://www.adisos.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "SysperTec Group",
+      "taille": "PME / Éditeur",
+      "localisation": "Orsay (91400)",
+      "secteur_activite": "Logiciels Sécurisés",
+      "missions_cyber_cloud": "Sécurisation des flux de données bancaires et mainframe",
+      "lien_carrieres": "https://www.syspertec.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Novalink",
+      "taille": "PME",
+      "localisation": "Massy (91120)",
+      "secteur_activite": "Infrastructures & Cloud",
+      "missions_cyber_cloud": "Migration Cloud AWS/Azure, sécurité des réseaux locaux et distants",
+      "lien_carrieres": "https://www.novalink.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Siveco Group",
+      "taille": "PME",
+      "localisation": "Massy (91120)",
+      "secteur_activite": "GMAO & Sécurité OT",
+      "missions_cyber_cloud": "Logiciels de gestion de maintenance industrielle et sécurité d'accès OT",
+      "lien_carrieres": "https://www.siveco-group.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ilex International",
+      "taille": "Mid-cap / Éditeur",
+      "localisation": "Massy (91120)",
+      "secteur_activite": "Gestion Identités (IAM)",
+      "missions_cyber_cloud": "IAM, contrôle d'accès, SSO, authentification forte PME/Grands Comptes",
+      "lien_carrieres": "https://www.ilex-international.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Acurat",
+      "taille": "PME",
+      "localisation": "Les Ulis (91940)",
+      "secteur_activite": "Informatique & Cybersécurité",
+      "missions_cyber_cloud": "Audit de sécurité réseau, supervision d'infrastructures et Cloud",
+      "lien_carrieres": "https://www.acurat.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sequans Communications",
+      "taille": "Mid-cap / Tech",
+      "localisation": "Massy (91120)",
+      "secteur_activite": "Puces IoT & Réseaux 5G",
+      "missions_cyber_cloud": "Sécurisation des communications IoT à bas niveau, firmware sécurisé",
+      "lien_carrieres": "https://www.sequans.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Cover-Me",
+      "taille": "Start-up / MSSP",
+      "localisation": "Puteaux / Yvelines",
+      "secteur_activite": "Cybersécurité Gérée",
+      "missions_cyber_cloud": "Protection contre les ransomwares, audits, supervision M365",
+      "lien_carrieres": "https://www.cover-me.io"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sentryo (Cisco)",
+      "taille": "Centre R&D Cyber",
+      "localisation": "Issy-les-Moulineaux (92130)",
+      "secteur_activite": "Cybersécurité OT/ICS",
+      "missions_cyber_cloud": "Détection des intrusions sur réseaux d'usines et contrôleurs SCADA",
+      "lien_carrieres": "https://www.cisco.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Pradeo",
+      "taille": "PME / Pure Player",
+      "localisation": "Issy-les-Moulineaux (92130)",
+      "secteur_activite": "Sécurité Mobile & Apps",
+      "missions_cyber_cloud": "Protection des smartphones pros, analyse statique/dynamique d'apps",
+      "lien_carrieres": "https://www.pradeo.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Onyx Security",
+      "taille": "PME",
+      "localisation": "Rueil-Malmaison (92500)",
+      "secteur_activite": "Conseil & Integration Cyber",
+      "missions_cyber_cloud": "Architecture de sécurité Cloud, IAM, durcissement d'infrastructures",
+      "lien_carrieres": "https://www.onyx-security.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Nephasys",
+      "taille": "PME",
+      "localisation": "Nanterre (92000)",
+      "secteur_activite": "Infrastructures & Cyber",
+      "missions_cyber_cloud": "Ingénierie réseau, audit d'infrastructures et infogérance sécurisée",
+      "lien_carrieres": "https://www.nephasys.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Cyberprotect (Pôle IDF)",
+      "taille": "PME / MSSP",
+      "localisation": "Issy-les-Moulineaux (92130)",
+      "secteur_activite": "SOC Managé",
+      "missions_cyber_cloud": "Surveillance 24/7 des réseaux d'entreprises, réponse aux attaques",
+      "lien_carrieres": "https://www.cyberprotect.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Eizo Rugged Solutions",
+      "taille": "PME / Tech",
+      "localisation": "Rueil-Malmaison (92500)",
+      "secteur_activite": "Systèmes Embarqués Critiques",
+      "missions_cyber_cloud": "Cartes graphiques et calculateurs durcis pour défense et aéronautique",
+      "lien_carrieres": "https://www.eizorugged.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Synacktiv",
+      "taille": "PME / Pure Player",
+      "localisation": "Paris / La Défense Proche",
+      "secteur_activite": "Pentest & Audit Cyber",
+      "missions_cyber_cloud": "Audit de code, tests d'intrusion avancés, reverse engineering, Red Team",
+      "lien_carrieres": "https://www.synacktiv.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Formind",
+      "taille": "Mid-cap / Pure Player",
+      "localisation": "Issy-les-Moulineaux (92130)",
+      "secteur_activite": "Conseil Cybersécurité",
+      "missions_cyber_cloud": "Gestion de crise cyber, audit d'architecture, sécurité Cloud AWS/Azure",
+      "lien_carrieres": "https://www.formind.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Inquest (Stelliant)",
+      "taille": "PME / Expertise",
+      "localisation": "Levallois / Rueil",
+      "secteur_activite": "Gestion Crise & Cyber Risk",
+      "missions_cyber_cloud": "Investigation post-incident, analyse de la vulnérabilité et audit",
+      "lien_carrieres": "https://www.inquest.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sartorius Stedim",
+      "taille": "ETI / Santé",
+      "localisation": "Dourdan (91410)",
+      "secteur_activite": "Biotech & Santé",
+      "missions_cyber_cloud": "OT/Factory Cybersecurity, AWS Cloud Infrastructure, Validation SI",
+      "lien_carrieres": "https://www.sartorius.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "BioMérieux (Site IDF)",
+      "taille": "Mid-cap / Santé",
+      "localisation": "Paris",
+      "secteur_activite": "Diagnostic & Santé",
+      "missions_cyber_cloud": "Medical Device Cybersecurity, Cloud Health Platform Security",
+      "lien_carrieres": "https://www.biomerieux.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Bel Group",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Agroalimentaire",
+      "missions_cyber_cloud": "Industrial OT Security, AWS Cloud Security, Cyber Risk Mgmt",
+      "lien_carrieres": "https://www.groupe-bel.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "SPIE ICS",
+      "taille": "Division ETI",
+      "localisation": "Cergy-Pontoise (95000)",
+      "secteur_activite": "Services Énergétiques & IT",
+      "missions_cyber_cloud": "Industrial IT Cyber, Smart City Security, Network Architecture",
+      "lien_carrieres": "https://www.spie.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Geodis (GVT Cyber)",
+      "taille": "Mid-cap",
+      "localisation": "Levallois-Perret",
+      "secteur_activite": "Transport & Logistique",
+      "missions_cyber_cloud": "Supply Chain Cyber Security, Cloud AWS, Security Operations",
+      "lien_carrieres": "https://geodis.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Keolis Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Transport Public",
+      "missions_cyber_cloud": "Public Transport Cyber, OT System Protection, Security Audit",
+      "lien_carrieres": "https://www.keolis.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Transdev Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Mobilité & Transport",
+      "missions_cyber_cloud": "Fleet Cyber Security, Cloud Security, Threat Monitoring",
+      "lien_carrieres": "https://www.transdev.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Storengy (ENGIE)",
+      "taille": "Filiale Spécialisée",
+      "localisation": "Bois-Colombes",
+      "secteur_activite": "Stockage Gaz & Énergie",
+      "missions_cyber_cloud": "OT Security, Industrial Cyber, High-Security Critical Sites",
+      "lien_carrieres": "https://www.storengy.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "GRTgaz",
+      "taille": "ETI / Publique",
+      "localisation": "Bois-Colombes",
+      "secteur_activite": "Transport Gaz",
+      "missions_cyber_cloud": "Sécurité des Systèmes SCADA/OT, Protection OIV, CERT",
+      "lien_carrieres": "https://www.grtgaz.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Framatome",
+      "taille": "Mid-cap / Nucléaire",
+      "localisation": "La Défense",
+      "secteur_activite": "Nucléaire",
+      "missions_cyber_cloud": "Cybersécurité des Contrôle-Commandes Nucléaires (OT), Cryptographie",
+      "lien_carrieres": "https://www.framatome.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "CEA Saclay (Cyber R&D)",
+      "taille": "Organisme Public R&D",
+      "localisation": "Saclay (91190)",
+      "secteur_activite": "Recherche Cyber & Défense",
+      "missions_cyber_cloud": "Recherche Cryptographie, Sécurité Matérielle, IA Cyber",
+      "lien_carrieres": "https://www.cea.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "ONERA",
+      "taille": "Organisme Public R&D",
+      "localisation": "Palaiseau / Châtillon",
+      "secteur_activite": "Recherche Aérospatiale",
+      "missions_cyber_cloud": "Sécurité des Systèmes Embarqués Aéronautiques, Cryptographie",
+      "lien_carrieres": "https://www.onera.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Inria Saclay",
+      "taille": "Organisme Public R&D",
+      "localisation": "Saclay (91190)",
+      "secteur_activite": "Institut Recherche",
+      "missions_cyber_cloud": "Recherche Cybersécurité, Formal Verification, Cloud Security",
+      "lien_carrieres": "https://www.inria.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "ANSSI",
+      "taille": "Agence d'État",
+      "localisation": "Paris",
+      "secteur_activite": "Cyberdéfense Nationale",
+      "missions_cyber_cloud": "Analyse de Menaces, CERT-FR, Qualification & Audit, R&D",
+      "lien_carrieres": "https://www.ssi.gouv.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Ministère des Armées (COMFRANCE / DGSE)",
+      "taille": "Institution Publique",
+      "localisation": "Paris / Balard",
+      "secteur_activite": "Secteur Public / Défense",
+      "missions_cyber_cloud": "Cyberdéfense, Cryptanalyse, Threat Intelligence, SOC Défense",
+      "lien_carrieres": "https://www.defense.gouv.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Bpifrance Cyber",
+      "taille": "Institution Publique",
+      "localisation": "Maisons-Alfort",
+      "secteur_activite": "Banque Publique",
+      "missions_cyber_cloud": "Gouvernance Cyber, AWS Cloud Security, DevSecOps",
+      "lien_carrieres": "https://www.bpifrance.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Arianespace",
+      "taille": "Mid-cap / Spatial",
+      "localisation": "Evry-Courcouronnes",
+      "secteur_activite": "Spatiale",
+      "missions_cyber_cloud": "Space Launch Cyber Security, Satellite Operations Security",
+      "lien_carrieres": "https://www.arianespace.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Eutelsat OneWeb",
+      "taille": "Mid-cap / Telecom",
+      "localisation": "Paris",
+      "secteur_activite": "Telecom Spatiales",
+      "missions_cyber_cloud": "Satellite Fleet Cyber, Cloud Network Security, SOC",
+      "lien_carrieres": "https://www.oneweb.net"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "CS Group (Sopra Steria Cyber)",
+      "taille": "Mid-cap",
+      "localisation": "Paris / Le Plessis",
+      "secteur_activite": "Défense & Cyber",
+      "missions_cyber_cloud": "Systèmes critiques, Souveraineté Cyber, Cryptographie",
+      "lien_carrieres": "https://www.csgroup.eu"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Algolia",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "Éditeur SaaS API",
+      "missions_cyber_cloud": "Infrastructure Security, AWS Multi-Region Security, DevSecOps",
+      "lien_carrieres": "https://www.algolia.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Payfit",
+      "taille": "Scale-up / Tech",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS RH & Paie",
+      "missions_cyber_cloud": "AppSec, Data Protection & Encryption, AWS Cloud Security",
+      "lien_carrieres": "https://payfit.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Eutelsat",
+      "taille": "Mid-cap",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Spatiale & Telecom",
+      "missions_cyber_cloud": "Satellite Network Security, Space Systems Cyber, SOC",
+      "lien_carrieres": "https://www.eutelsat.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Richemont France",
+      "taille": "Mid-cap / Luxe",
+      "localisation": "Paris",
+      "secteur_activite": "Luxe",
+      "missions_cyber_cloud": "Cyber Threat Operations, E-Commerce AppSec, Infrastructure Cyber",
+      "lien_carrieres": "https://careers.richemont.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Auchan Retail Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "Croix / Paris",
+      "secteur_activite": "Grande Distribution",
+      "missions_cyber_cloud": "Gouvernance Cyber, Cloud AWS/Azure Security, Security Operations",
+      "lien_carrieres": "https://www.auchan-recrute.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Les Mousquetaires (STIME Cyber)",
+      "taille": "Grand Groupe",
+      "localisation": "Bondoufle (91)",
+      "secteur_activite": "Distribution",
+      "missions_cyber_cloud": "Sécurité Supply Chain, SOC, Cloud Infrastructure Security",
+      "lien_carrieres": "https://www.rejoindrelesmousquetaires.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Fnac Darty",
+      "taille": "Mid-cap",
+      "localisation": "Ivry-sur-Seine",
+      "secteur_activite": "Distribution Spécialisée",
+      "missions_cyber_cloud": "E-Commerce AppSec, Cyber Fraud Monitoring, Cloud Security",
+      "lien_carrieres": "https://www.fnacdarty.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Sodexo Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Services & Restauration",
+      "missions_cyber_cloud": "Global Cyber Risk & Compliance, Identity Management, Cloud Cyber",
+      "lien_carrieres": "https://www.sodexo.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Accor Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Hôtellerie & Services",
+      "missions_cyber_cloud": "Hotel IT Security, Payment Gateway Cyber (PCI-DSS), Cloud AWS",
+      "lien_carrieres": "https://careers.accor.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "SUEZ Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "La Défense",
+      "secteur_activite": "Environnement & Eau",
+      "missions_cyber_cloud": "OT/ICS Security sur sites industriels, Cloud AWS, SOC Monitoring",
+      "lien_carrieres": "https://www.suez.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "CMA CGM (CEVA Cyber)",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Marseille",
+      "secteur_activite": "Maritime & Logistique",
+      "missions_cyber_cloud": "Maritime OT Cyber, Port Systems Security, Global SOC",
+      "lien_carrieres": "https://www.cmacgm-group.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Bolloré Logistics Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "Puteaux",
+      "secteur_activite": "Logistique & Médias",
+      "missions_cyber_cloud": "Global Cyber Governance, Network Security, Incident Response",
+      "lien_carrieres": "https://www.bollore.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Getlink (Eurotunnel Cyber)",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Transport & Infrastructures",
+      "missions_cyber_cloud": "Critical Infrastructure Cyber (OT), Rail Security, SOC",
+      "lien_carrieres": "https://www.getlinkgroup.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Enedis Cyber",
+      "taille": "Grand Groupe Public",
+      "localisation": "La Défense",
+      "secteur_activite": "Distribution Électrique",
+      "missions_cyber_cloud": "Smart Grid Cybersecurity, Linky IoT Security, OT Cyber Ops",
+      "lien_carrieres": "https://www.enedis.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Clever Cloud",
+      "taille": "PME / Tech",
+      "localisation": "Paris / Nantes",
+      "secteur_activite": "Cloud Provider PaaS",
+      "missions_cyber_cloud": "Platform Security, Network Isolation, OpenSource Infrastructure",
+      "lien_carrieres": "https://www.clever-cloud.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Yubico France",
+      "taille": "Mid-cap / Pure Player",
+      "localisation": "Paris",
+      "secteur_activite": "Sécurité Identité",
+      "missions_cyber_cloud": "Hardware Security Keys (FIDO2), IAM Security, Cryptographie",
+      "lien_carrieres": "https://www.yubico.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Lydia (Sumeria)",
+      "taille": "Start-up / Fintech",
+      "localisation": "Paris",
+      "secteur_activite": "Fintech Mobile",
+      "missions_cyber_cloud": "Mobile AppSec, Cloud AWS Security, Fraud Analytics & SOC",
+      "lien_carrieres": "https://sumeria.eu"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Kering Eyewear Cyber",
+      "taille": "Mid-cap / Luxe",
+      "localisation": "Paris",
+      "secteur_activite": "Luxe & Tech",
+      "missions_cyber_cloud": "Connected Devices Cyber, Cloud Governance, Security Ops",
+      "lien_carrieres": "https://www.kering.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "EssilorLuxottica Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "Charenton-le-Pont",
+      "secteur_activite": "Santé Visuelle & Luxe",
+      "missions_cyber_cloud": "Global Cyber Security Center, Connected Eyewear Security, Cloud",
+      "lien_carrieres": "https://www.essilorluxottica.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Emeis (Orpea)",
+      "taille": "Mid-cap",
+      "localisation": "Puteaux",
+      "secteur_activite": "Santé & Services",
+      "missions_cyber_cloud": "Protection Données de Santé, SOC, Identity Management",
+      "lien_carrieres": "https://emeis.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Lactalis Cyber",
+      "taille": "Grand Groupe",
+      "localisation": "Paris / Laval",
+      "secteur_activite": "Agroalimentaire",
+      "missions_cyber_cloud": "Sécurité Usines (OT), CERT Groupe, IAM, Infrastructure",
+      "lien_carrieres": "https://www.lactalis.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Elior Group Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Restauration & Services",
+      "missions_cyber_cloud": "Sécurité SI, Governance & Incident Response, IAM",
+      "lien_carrieres": "https://www.eliorgroup.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Club Med Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Tourisme & Loisirs",
+      "missions_cyber_cloud": "E-Commerce AppSec, SecOps, Cloud Infrastructure Security",
+      "lien_carrieres": "https://www.clubmedcareers.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Pierre & Vacances Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Tourisme",
+      "missions_cyber_cloud": "Sécurité SI, Cloud Governance, Threat Management",
+      "lien_carrieres": "https://www.groupepvcp.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Météo-France Cyber",
+      "taille": "Institution Publique",
+      "localisation": "Saint-Mandé",
+      "secteur_activite": "Secteur Public / Climat",
+      "missions_cyber_cloud": "Sécurité Calculateurs Haute Performance (HPC), Cloud AWS",
+      "lien_carrieres": "https://meteofrance.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "C-Security (Subsea 7)",
+      "taille": "Mid-cap",
+      "localisation": "Suresnes",
+      "secteur_activite": "Ingénierie Offshore",
+      "missions_cyber_cloud": "Subsea Systems Cyber, Maritime OT Security, AWS Cloud Security",
+      "lien_carrieres": "https://www.subsea7.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Technip Energies",
+      "taille": "Mid-cap",
+      "localisation": "Nanterre",
+      "secteur_activite": "Ingénierie Énergétique",
+      "missions_cyber_cloud": "OT Cybersecurity, Industrial Plant Protection, AWS Security",
+      "lien_carrieres": "https://www.technipenergies.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Aperam Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Châtillon",
+      "secteur_activite": "Metallurgie & Industrie",
+      "missions_cyber_cloud": "Industrial OT Security, AWS Cloud Infrastructure, SOC",
+      "lien_carrieres": "https://www.aperam.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Imerys Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Minéraux & Industrie",
+      "missions_cyber_cloud": "Global Cyber Risk, Industrial IT Protection, AWS Security",
+      "lien_carrieres": "https://www.imerys.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Vallourec Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Meudon",
+      "secteur_activite": "Industrie Métallurgique",
+      "missions_cyber_cloud": "Industrial Cyber OT, SecOps Monitoring, AWS Infrastructure",
+      "lien_carrieres": "https://www.vallourec.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Eramet Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Mines & Métallurgie",
+      "missions_cyber_cloud": "OT/ICS Security, Cyber Operations Center, Cloud Security",
+      "lien_carrieres": "https://www.eramet.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Vicat Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris / Isère",
+      "secteur_activite": "Matériaux de Construction",
+      "missions_cyber_cloud": "Industrial Plant Cybersecurity, Network Isolation, SecOps",
+      "lien_carrieres": "https://www.vicat.fr"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Nexans Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Courbevoie",
+      "secteur_activite": "Câbles & Énergie",
+      "missions_cyber_cloud": "Smart Grid Cyber, Industrial Plant OT Security, AWS Cloud",
+      "lien_carrieres": "https://www.nexans.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Rexel Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris",
+      "secteur_activite": "Distribution Électrique",
+      "missions_cyber_cloud": "E-Commerce AppSec, IoT Product Security, Cloud Governance",
+      "lien_carrieres": "https://www.rexel.com"
+    },
+    {
+      "categorie": "Cyber & Cloud (Hors ESN)",
+      "nom": "Manitou Group Cyber",
+      "taille": "Mid-cap",
+      "localisation": "Paris / Ancenis",
+      "secteur_activite": "Engins & Robotique",
+      "missions_cyber_cloud": "Connected Machinery Security, Telematics Cyber, OT Security",
+      "lien_carrieres": "https://www.manitou-group.com"
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Alan",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Assurance santé digitale (InsurTech)",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://alan.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "PayFit",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SIRH / Paie SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://payfit.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Spendesk",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech - gestion des dépenses",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://spendesk.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Aircall",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Téléphonie cloud SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://aircall.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Mirakl",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Marketplace SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://mirakl.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Contentsquare",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Analytics UX",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://contentsquare.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Swile",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech - avantages salariés",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://swile.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ledger",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité crypto / hardware",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ledger.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Doctolib",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Levallois-Perret",
+      "secteur_activite": "SaaS santé",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://doctolib.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Qonto",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech - néobanque pro",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://qonto.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Back Market",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "E-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://back.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Younited",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech - crédit",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://younited.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "ManoMano",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "E-commerce / marketplace tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://manomano.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sorare",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Blockchain / gaming",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sorare.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Shift Technology",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "IA / InsurTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://shift.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Algolia",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS recherche/API",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://algolia.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Dataiku",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "IA / Data Science platform",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://dataiku.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Payfit",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Paie SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://payfit.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Malt",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Marketplace freelances tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://malt.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Yousign",
+      "taille": "PME / Startup",
+      "localisation": "Paris/La Rochelle",
+      "secteur_activite": "SaaS signature électronique",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://yousign.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Skello",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS RH planning",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://skello.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Lucca",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SIRH SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://lucca.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Agicap",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech trésorerie",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://agicap.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sendinblue / Brevo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS marketing",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sendinblue.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "PrestaShop",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "E-commerce open source",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://prestashop.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Talkwalker",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS social listening",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://talkwalker.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Kili Technology",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "IA / Data labeling",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://kili.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cleverconnect",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS RH recrutement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cleverconnect.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Papernest",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech comparateur / API",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://papernest.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Wynd (ex Zenpark)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech mobilité",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://wynd.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ornikar",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech mobilité",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ornikar.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "OpenClassrooms",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://openclassrooms.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "360Learning",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://360learning.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Livestorm",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS webinar",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://livestorm.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Front",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS collaboration email",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://front.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Klaxoon",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Rennes",
+      "secteur_activite": "SaaS collaboration",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://klaxoon.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Salesroom / Modjo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "IA vente / SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://salesroom.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cegid (filiale)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "ERP / SaaS gestion",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cegid.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ivalua",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS achats/procurement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ivalua.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Vestiaire Collective",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech e-commerce",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://vestiaire.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Meero",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech photo IA",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://meero.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Voodoo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Gaming mobile tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://voodoo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Believe",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Musique digitale tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://believe.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Deezer",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Streaming musique tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://deezer.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Withings",
+      "taille": "PME / Startup",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "IoT santé connectée",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://withings.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Netatmo",
+      "taille": "PME / Startup",
+      "localisation": "Boulogne-Billancourt",
+      "secteur_activite": "IoT domotique",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://netatmo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Devialet",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech audio / hardware",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://devialet.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Doctrine",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "LegalTech IA",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://doctrine.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Lefebvre Dalloz (pôle tech)",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Levallois-Perret",
+      "secteur_activite": "LegalTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://lefebvre.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Leeto",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS RH avantages",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://leeto.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Payhawk",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech dépenses",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://payhawk.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Silvr",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech financement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://silvr.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "October (Lendix)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech prêts",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://october.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Lendable",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://lendable.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Blank (Qonto)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech indépendants",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://blank.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Libeo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech paiement B2B",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://libeo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Pennylane",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech comptabilité SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://pennylane.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Indy",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech comptabilité indépendants",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://indy.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Tiime",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech comptabilité",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://tiime.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Fizen",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech comptabilité PME",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://fizen.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Dougs",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Comptabilité en ligne tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://dougs.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Yuzu (ex Team.blue)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Hébergement / SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://yuzu.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "o2switch",
+      "taille": "PME / Startup",
+      "localisation": "IDF (rattachement commercial)",
+      "secteur_activite": "Hébergement web",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://o2switch.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Scaleway",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cloud provider",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://scaleway.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "OVHcloud (filiale IDF)",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Roubaix",
+      "secteur_activite": "Cloud / hébergement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ovhcloud.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Clever Cloud",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Nantes",
+      "secteur_activite": "Cloud PaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://clever.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Jolokia (Blade / Shadow)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cloud gaming tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://jolokia.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Theodo Apps",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Développement mobile",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://theodo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Padok",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "DevOps / Cloud conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://padok.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Tanker",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité chiffrement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://tanker.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sqreen (Datadog)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité applicative",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sqreen.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Vade Secure",
+      "taille": "PME / Startup",
+      "localisation": "Hem/Paris",
+      "secteur_activite": "Cybersécurité email",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://vade.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sifer",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité audit",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sifer.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Advens",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité MSSP",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://advens.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Almond",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://almond.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "ITrust",
+      "taille": "PME / Startup",
+      "localisation": "Toulouse/Paris",
+      "secteur_activite": "Cybersécurité SOC/SIEM",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://itrust.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Egerie Software",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "GRC cybersécurité SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://egerie.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Tenacy",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité GRC SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://tenacy.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sekoia.io",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité XDR",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sekoiaio.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Gatewatcher",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité détection menaces",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://gatewatcher.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Yogosha",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité bug bounty",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://yogosha.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "YesWeHack",
+      "taille": "PME / Startup",
+      "localisation": "Paris/La Rochelle",
+      "secteur_activite": "Cybersécurité bug bounty",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://yeswehack.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "HarfangLab",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité EDR",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://harfanglab.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Stormshield",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Lille",
+      "secteur_activite": "Cybersécurité réseau",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://stormshield.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Wallix",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité PAM",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://wallix.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Systancia",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Sausheim",
+      "secteur_activite": "Cybersécurité identité/accès",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://systancia.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "InterCERT / CERT-XMCO",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://intercert.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "XMCO",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité audit/pentest",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://xmco.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Vaadata",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Lyon",
+      "secteur_activite": "Cybersécurité pentest",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://vaadata.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "LEXSI (Orange Cyberdefense)",
+      "taille": "PME / Startup",
+      "localisation": "Levallois-Perret",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://lexsi.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Amossys",
+      "taille": "PME / Startup",
+      "localisation": "Rennes/Paris",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://amossys.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Conscio Technologies",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité sensibilisation SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://conscio.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Riskinsight (RS2i)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "GRC / risques",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://riskinsight.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Skopos Sécurité",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://skopos.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Squad Consulting",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité/IT conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://squad.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Diateam",
+      "taille": "PME / Startup",
+      "localisation": "Rennes/Paris",
+      "secteur_activite": "Cyber-range / formation cyber",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://diateam.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "SecludIT (Outscale)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cloud sécurité",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://secludit.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Outscale (Dassault)",
+      "taille": "PME / Startup",
+      "localisation": "Saint-Cloud",
+      "secteur_activite": "Cloud souverain",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://outscale.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "3DS Outscale",
+      "taille": "PME / Startup",
+      "localisation": "Saint-Cloud",
+      "secteur_activite": "Cloud infrastructure",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://3ds.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "NumSpot",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cloud souverain",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://numspot.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cloud Temple",
+      "taille": "PME / Startup",
+      "localisation": "Nanterre",
+      "secteur_activite": "Cloud/hébergement souverain",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cloud.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Jaguar Network",
+      "taille": "PME / Startup",
+      "localisation": "Marseille/Paris",
+      "secteur_activite": "Cloud/télécom",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://jaguar.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ikoula",
+      "taille": "PME / Startup",
+      "localisation": "Vitry-sur-Seine",
+      "secteur_activite": "Hébergement cloud",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ikoula.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Waycom",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Réseaux / télécom entreprise",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://waycom.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Nomios",
+      "taille": "PME / Startup",
+      "localisation": "Paris/La Défense",
+      "secteur_activite": "Cybersécurité/réseaux intégrateur",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://nomios.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Approach Cyber (ex CyberVadis...)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://approach.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "CyberVadis",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité notation fournisseurs",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cybervadis.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Tehtris",
+      "taille": "PME / Startup",
+      "localisation": "Bordeaux/Paris",
+      "secteur_activite": "Cybersécurité XDR",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://tehtris.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Glimps",
+      "taille": "PME / Startup",
+      "localisation": "Rennes/Paris",
+      "secteur_activite": "Cybersécurité IA malware",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://glimps.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Amplitude Cyber",
+      "taille": "PME / Startup",
+      "localisation": "Levallois-Perret",
+      "secteur_activite": "Cybersécurité gestion de crise",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://amplitude.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Intrinsec",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité MSSP",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://intrinsec.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cyberzen",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cyberzen.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Synacktiv",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité pentest offensif",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://synacktiv.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Randori (via IBM)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Cybersécurité",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://randori.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sifaris",
+      "taille": "PME / Startup",
+      "localisation": "Puteaux",
+      "secteur_activite": "Cybersécurité conseil",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sifaris.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "SNCF Digital (filiale tech)",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Saint-Denis",
+      "secteur_activite": "Tech transport",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sncf.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ratp Smart Systems",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech transport / IoT",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ratp.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Zenpark",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Mobilité / Tech parking",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://zenpark.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Klaxit / Karos",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Covoiturage tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://klaxit.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "BlaBlaCar",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Mobilité tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://blablacar.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cityscoot",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Mobilité électrique tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cityscoot.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cocolis",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Mobilité tech logistique",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cocolis.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Stuart",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Logistique tech / livraison",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://stuart.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ivy (ex Stuart)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Logistique tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ivy.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Everoad (Fretlink)",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Lille",
+      "secteur_activite": "Logistique tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://everoad.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Shippeo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Supply chain tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://shippeo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Colisweb",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Logistique tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://colisweb.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Tilkee",
+      "taille": "PME / Startup",
+      "localisation": "Lyon/Paris",
+      "secteur_activite": "SaaS suivi commercial",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://tilkee.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Payplug",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech paiement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://payplug.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Lyra Collect (Lyra Network)",
+      "taille": "PME / Startup",
+      "localisation": "Levallois-Perret",
+      "secteur_activite": "FinTech paiement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://lyra.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Rentabiliweb",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Tech paiement / média",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://rentabiliweb.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Smart2Pay (Paysafe)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech paiement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://smart2pay.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Treezor (Société Générale)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech BaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://treezor.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Bridge (Bankin')",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech API bancaire",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://bridge.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Bankin'",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech gestion finances",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://bankin.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Yomoni",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech épargne robo-advisor",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://yomoni.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Nalo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech épargne",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://nalo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "WeSave",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech épargne",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://wesave.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Fortuneo (filiale tech)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech banque en ligne",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://fortuneo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Younited Pay",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech paiement fractionné",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://younited.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Floa Bank (tech)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech paiement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://floa.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Alma",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech paiement fractionné",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://alma.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "October",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech financement PME",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://october.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "WeFund",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "FinTech financement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://wefund.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Homunity",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech / FinTech immobilier",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://homunity.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Masteos",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech investissement",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://masteos.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Meilleursbiens.com",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://meilleursbienscom.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Beanstock",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech investissement locatif",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://beanstock.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Hosman",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech agence immobilière tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://hosman.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Bien'ici",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech portail immobilier",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://bienici.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "SeLoger (filiale tech)",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Boulogne-Billancourt",
+      "secteur_activite": "PropTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://seloger.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Homeloop",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "PropTech achat-revente",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://homeloop.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "iAdvize",
+      "taille": "PME / Startup",
+      "localisation": "Nantes/Paris",
+      "secteur_activite": "SaaS relation client conversationnelle",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://iadvize.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Zendesk France (filiale)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS support client",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://zendesk.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cresus / Crisp",
+      "taille": "PME / Startup",
+      "localisation": "Nantes/Paris",
+      "secteur_activite": "SaaS support client",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cresus.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Klaviyo France",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS marketing automation",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://klaviyo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Batch.com",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS marketing mobile",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://batchcom.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "AB Tasty",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS A/B testing / optimisation",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ab.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Kameleoon",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS personnalisation web",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://kameleoon.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Mediarithmics",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS marketing data",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://mediarithmics.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Commanders Act",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS tag management/CDP",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://commanders.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Piano Software (filiale)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS analytics média",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://piano.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Digitaleo",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Vannes",
+      "secteur_activite": "SaaS marketing local",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://digitaleo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Actito",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Bruxelles",
+      "secteur_activite": "SaaS marketing automation",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://actito.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sarbacane",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS emailing",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sarbacane.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Mailjet (Sinch)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS emailing API",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://mailjet.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "SendinBlue/Brevo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS marketing automation",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sendinblue/brevo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Vestalia (Sendcloud)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS logistique e-commerce",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://vestalia.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Boxtal",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS logistique / expédition",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://boxtal.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Chronopost (pôle digital)",
+      "taille": "PME / Startup",
+      "localisation": "Issy-les-Moulineaux",
+      "secteur_activite": "Tech logistique",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://chronopost.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Made.com Tech (ex)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "E-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://madecom.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Cdiscount (pôle IDF)",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Bordeaux",
+      "secteur_activite": "E-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://cdiscount.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Veepee (ex Vente-Privee)",
+      "taille": "PME / Startup",
+      "localisation": "La Plaine Saint-Denis",
+      "secteur_activite": "E-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://veepee.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Showroomprivé",
+      "taille": "PME / Startup",
+      "localisation": "Paris/Aubervilliers",
+      "secteur_activite": "E-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://showroomprivé.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Sarenza (Amazon)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "E-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://sarenza.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ankorstore",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Marketplace B2B tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ankorstore.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Faume",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "Marketplace / e-commerce tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://faume.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Wynd Legal (LegalPlace)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "LegalTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://wynd.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Captain Contrat",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "LegalTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://captain.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Leo & Legal",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "LegalTech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://leo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Jenji",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS notes de frais IA",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://jenji.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Rydoo (filiale)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS notes de frais",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://rydoo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "N2F",
+      "taille": "PME / Startup",
+      "localisation": "Nantes/Paris",
+      "secteur_activite": "SaaS notes de frais",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://n2f.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Eurécia",
+      "taille": "PME / Startup",
+      "localisation": "Toulouse/Paris",
+      "secteur_activite": "SIRH SaaS PME",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://eurécia.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Factorial France",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SIRH SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://factorial.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Personio France",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SIRH SaaS",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://personio.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Figures",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS data RH rémunération",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://figures.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Javelo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SIRH SaaS entretiens",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://javelo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Elevo",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SIRH SaaS performance",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://elevo.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Supermood",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS engagement collaborateur",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://supermood.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Zest",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS bien-être / RH",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://zest.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Moka.care",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "SaaS santé mentale entreprise",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://mokacare.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Ignition Program",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech / formation tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://ignition.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Le Wagon",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech bootcamp dev",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://le.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Simplon.co",
+      "taille": "PME / Startup",
+      "localisation": "Montreuil",
+      "secteur_activite": "EdTech / inclusion numérique",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://simplonco.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Datascientest",
+      "taille": "PME / Startup",
+      "localisation": "Paris/La Défense",
+      "secteur_activite": "EdTech data",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://datascientest.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "Jedha Bootcamp",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech data/IA",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://jedha.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "O'clock",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech bootcamp dev",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://oclock.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "42 (École 42 - lien entreprises)",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech/tech",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://42.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    },
+    {
+      "categorie": "PME Informatique (hors ESN)",
+      "nom": "WebForce3",
+      "taille": "PME / Startup",
+      "localisation": "Paris",
+      "secteur_activite": "EdTech numérique",
+      "missions_cyber_cloud": "",
+      "lien_carrieres": "https://webforce3.com/carrieres (à vérifier)",
+      "remarques": "Liste compilée à partir de connaissances générales sur l'écosystème tech francilien — vérifier l'actualité des offres de stage avant candidature."
+    }
+  ]
+}
